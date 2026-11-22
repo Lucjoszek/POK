@@ -1,0 +1,14 @@
+{
+  "name": "POK1",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "oxfmt": "^0.79.0",
+    "oxlint": "^1.94.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
